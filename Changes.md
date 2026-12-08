@@ -1,5 +1,10 @@
 # Change log for the Self-assessment question behaviour
 
+## Changes in 1.6
+
+* This version is compatible with Moodle 5.3.
+
+
 ## Changes in 1.5
 
 * This version supports Moodle 4.5+ and Moodle 5 stable.
