@@ -24,10 +24,10 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2025110700;
+$plugin->version   = 2026120800;
 $plugin->requires  = 2021051700;
 $plugin->maturity  = MATURITY_STABLE;
 $plugin->component = 'qbehaviour_selfassess';
-$plugin->release   = 'v1.4 for Moodle 3.11+';
+$plugin->release   = 'v1.6 for Moodle 5.3+';
 
 $plugin->outestssufficient = true;
