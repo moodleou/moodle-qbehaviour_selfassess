@@ -22,6 +22,7 @@ use qtype_recordrtc_test_helper;
 
 defined('MOODLE_INTERNAL') || die();
 
+global $CFG;
 require_once(__DIR__ . '/../../../engine/lib.php');
 require_once(__DIR__ . '/../../../engine/tests/helpers.php');
 require_once(__DIR__ . '/../../../type/recordrtc/tests/walkthrough_test.php');
